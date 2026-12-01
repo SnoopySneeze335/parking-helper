@@ -1,2 +1,2 @@
 # Welcome to Parking Helper!
-More to come soon
+Parking Helper is currently in early testing, come back soon for a public release. 
